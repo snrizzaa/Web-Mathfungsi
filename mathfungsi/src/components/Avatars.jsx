@@ -60,9 +60,18 @@ export function NaraAvatar({ size = 96 }) {
   /></Frame>;
 }
 export function BimaAvatar({ size = 96 }) {
-  return <Frame bg={BG.bima} size={size}><Body skin="#f0c9a6" cloth="#ff9f45" clothDark="#ec8324"
-    hair={<path d="M56 80 q0 -48 44 -48 q44 0 44 48 q-4 -16 -14 -18 q2 -10 -8 -12 q-6 6 -22 6 q-16 0 -22 -6 q-10 2 -8 12 q-10 2 -14 18 Z" fill="#1e1e30" />
-          <path d="M140 62 q10 6 8 18 q-6 -8 -10 -8 Z" fill="#1e1e30" />} /></Frame>;
+  return (
+    <Frame bg={BG.bima} size={size}>
+      <Body skin="#f0c9a6" cloth="#ff9f45" clothDark="#ec8324"
+        hair={
+          <>
+            <path d="M56 80 q0 -48 44 -48 q44 0 44 48 q-4 -16 -14 -18 q2 -10 -8 -12 q-6 6 -22 6 q-16 0 -22 -6 q-10 2 -8 12 q-10 2 -14 18 Z" fill="#1e1e30" />
+            <path d="M140 62 q10 6 8 18 q-6 -8 -10 -8 Z" fill="#1e1e30" />
+          </>
+        } 
+      />
+    </Frame>
+  );
 }
 export function LilaAvatar({ size = 96 }) {
   return <Frame bg={BG.lila} size={size}><Body skin="#f7d5b5" cloth="#7fe0b4" clothDark="#4fcf9a"
